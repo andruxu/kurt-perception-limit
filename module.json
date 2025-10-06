@@ -1,19 +1,19 @@
 {
   "id": "kurt-perception-limit",
   "title": "Kurt Perception Limit v13",
-  "description": "Limita la percezione dei token con range dinamico via chat (p on / p off / p <rangeFt>). Avvio automatico per tutti i client.",
+  "description": "Module for Foundry VTT: automatic token visibility control (p on / p off / p <range>).",
   "version": "1.0.0",
   "authors": [
     {
       "name": "Kurt"
     }
   ],
-  "compatibility": {
-    "minimum": "13",
-    "verified": "13.308"
-  },
+  "compatibleCoreVersion": "13",
+  "system": "pf1",
   "esmodules": [
     "perception-limit.js"
   ],
+  "manifest": "https://raw.githubusercontent.com/andruxu/kurt-perception-limit/main/module.json",
+  "download": "https://github.com/andruxu/kurt-perception-limit/archive/refs/heads/main.zip",
   "license": "MIT"
 }

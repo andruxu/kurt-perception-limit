@@ -1,0 +1,19 @@
+{
+  "id": "kurt-perception-limit",
+  "title": "Kurt Perception Limit v13",
+  "description": "Limita la percezione dei token con range dinamico via chat (p on / p off / p <rangeFt>). Avvio automatico per tutti i client.",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Kurt"
+    }
+  ],
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13.308"
+  },
+  "esmodules": [
+    "perception-limit.js"
+  ],
+  "license": "MIT"
+}
